@@ -43,19 +43,23 @@
 
 ## 实机演示
 
-以下原图来自隔离副本开发期实机捕获，未修改图片内容；展示代表性中文路径，并非最终版所有页面的逐项验收截图。窗口中的测试名称仅用于开发隔离，不带入玩家版。
+以下四张为用户提供的实机原图，保留原始内容，按标题画面、主菜单、战斗和胜利结算的顺序展示。
 
-对白白话模式（v9）：
+标题画面：
 
-![中文对白](docs/images/dialogue.png)
+![中文标题画面](docs/images/title.png)
 
-装备与特性（v9）：
+主菜单：
 
-![中文装备与特性](docs/images/traits.png)
+![中文主菜单](docs/images/main-menu.png)
 
-操作说明（v7）：
+战斗：
 
-![中文操作说明](docs/images/controls.png)
+![中文战斗界面](docs/images/battle.png)
+
+胜利结算：
+
+![中文胜利结算](docs/images/victory.png)
 
 ## 制作与授权
 
