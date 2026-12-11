@@ -1,0 +1,73 @@
+{
+  "Version": "v0.1.0-rc.1",
+  "Runner": "payload/xdelta3.exe",
+  "RunnerSha256": "732980d52f9220dc81817ccdd0c295eadce8a0048a24c2a771a73f791ac824e9",
+  "Files": [
+    {
+      "Path": "This Way Madness Lies_Data/Managed/Assembly-CSharp.dll",
+      "SourceSha256": "705abe345d5ea0a73d46190f7dc74b22bceb23e8876d06f50ebb27c9e1a27fc1",
+      "TargetSha256": "d53156045a96606e3dda13c531354483c9ad960ffcfb9832a3c977310dba412a",
+      "SourceSize": 2583040,
+      "TargetSize": 2442752,
+      "Delta": "payload/files/00.vcdiff",
+      "DeltaSha256": "eb070c3aa7c98cc58d5d5296e6eee48d0e4dfddf7f9e064f5dc0e652c49553ab"
+    },
+    {
+      "Path": "This Way Madness Lies_Data/sharedassets0.assets",
+      "SourceSha256": "5533373c1be7dcec7bad11a4e0376ab1e6b72296ce1b2c3c567573bcdb4386ea",
+      "TargetSha256": "94fba6fd99cddcf848f264b5fb5021388d7f7abc174f527deddb98dc3d718ab3",
+      "SourceSize": 22096,
+      "TargetSize": 1066904,
+      "Delta": "payload/files/01.vcdiff",
+      "DeltaSha256": "7130e6997ac94c144d34386a5905d46427d9f0574c44991b59c5f1bfe74009e7"
+    },
+    {
+      "Path": "This Way Madness Lies_Data/sharedassets1.assets",
+      "SourceSha256": "d707577005600f33bf0c5ba515cf7efb1b6c27ebf911bbedf69c78a5aa301cf9",
+      "TargetSha256": "3f251018ad513064635751fe47c287703710334700bdecba0327879bd5e4c4e1",
+      "SourceSize": 181400,
+      "TargetSize": 17220328,
+      "Delta": "payload/files/02.vcdiff",
+      "DeltaSha256": "378a76854d8cd733f52260874acddd4b83efad7b99680ed76d9a5d710b3aa51b"
+    },
+    {
+      "Path": "This Way Madness Lies_Data/sharedassets2.assets",
+      "SourceSha256": "508e62f3e31499720d6587a4d2f9c79dc19802a3de4e4e79a3ad89aa00af3029",
+      "TargetSha256": "7dc80aacf93fa384997fea0c436ef3b6c9b658e04d5ebdf13454d02e00fb0b42",
+      "SourceSize": 17980676,
+      "TargetSize": 59989160,
+      "Delta": "payload/files/03.vcdiff",
+      "DeltaSha256": "2cc4c41c667bc2c4981fcdc44513137d70187564ee388be491f5dc6106db52e3"
+    },
+    {
+      "Path": "This Way Madness Lies_Data/sharedassets4.assets",
+      "SourceSha256": "2febdd9b0c1635866fa081947f109aa855a4c4e80ada9b906b64ebdaccdb9c93",
+      "TargetSha256": "45fa2f93bc921c2ff16f91f62514732bbd28f46b7fe9950f301bdaf036064562",
+      "SourceSize": 10524748,
+      "TargetSize": 12621776,
+      "Delta": "payload/files/04.vcdiff",
+      "DeltaSha256": "fef10fe67fb73d0e3441cdca4340f6fd1a1847b47df7eab661a03dea2df7dd58"
+    },
+    {
+      "Path": "This Way Madness Lies_Data/level2",
+      "SourceSha256": "c1a173cfb6054222af4143d4cee75f1e8e3dc9b3f3000cd69d3c202dfc667106",
+      "TargetSha256": "8607e487521cdf0c0090929c289514b378454c59e88e7cb052fa7f41421bcb75",
+      "SourceSize": 988544,
+      "TargetSize": 988608,
+      "Delta": "payload/files/05.vcdiff",
+      "DeltaSha256": "eaab49149d44f6b52219288c372aac89e65e5e1c5eae197f931bc85d938d6d0a"
+    }
+  ],
+  "Dependencies": [
+    {
+      "Path": "This Way Madness Lies_Data/Managed/UnityEngine.CoreModule.dll",
+      "Sha256": "fc73768f50d26119d598b764498cfcef4036f8c46daa16122f53558a8d4866cb",
+      "Size": 1064960
+    },
+    {
+      "Path": "This Way Madness Lies_Data/Managed/Assembly-CSharp-firstpass.dll",
+      "Sha256": "a78d00869f4807c01c542722e78661df3edea9b7b337c517a3be51161d3a6265",
+      "Size": 335360
+    }
+  ]
+}

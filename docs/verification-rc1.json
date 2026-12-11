@@ -1,0 +1,21 @@
+{
+  "version": "v0.1.0-rc.1",
+  "status": "public-test",
+  "zip_size": 8403762,
+  "zip_sha256": "52aaa17e7c42bd4328ae198d20be7d6227a712d62224a454e021833ad643940f",
+  "installer_sha256": "ae9381823ef52e6dbfae6188206caec8716c6bf6c494725bb8b0ef3430fb55e8",
+  "cli_cases": 30,
+  "gui_manual_directory_and_real_folder_dialog": true,
+  "gui_install_check_restore": true,
+  "first_install_extra_files_bytes": 126613625,
+  "player_method_comparison_count": 4647,
+  "original_save_and_steam_methods_verified": 6,
+  "user_v16_native_passed": [
+    1,
+    2
+  ],
+  "native_game_launches_this_publication": 0,
+  "full_story_and_platform_cloud_validation": false,
+  "translation_license": "CC-BY-NC-SA-4.0",
+  "translation_license_scope": "New Chinese translations only"
+}
